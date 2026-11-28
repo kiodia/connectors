@@ -151,7 +151,7 @@ class DataspaceCollector:
     #: falls back on the same default so both web-grounded calls of the app
     #: stay on one model.
     SEARCH_MODEL_ENV = ("GEMINI_DATASPACE_MODEL", "GEMINI_RESEARCH_MODEL")
-    DEFAULT_SEARCH_MODEL = "gemini-3.5-flash"
+    DEFAULT_SEARCH_MODEL = "gemini-3.8-flash"
 
     #: Pages of Google CSE results the :meth:`cse` source reads, ten each. Three
     #: is what covers a city's worth of venues while staying well inside the
