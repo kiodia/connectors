@@ -24,7 +24,7 @@ class GeminiUrlContextScraper(Scraper):
 
     name = "gemini-url-context"
 
-    DEFAULT_MODEL = "gemini-2.5-flash"
+    DEFAULT_MODEL = "gemini-3.8-flash"
 
     DEFAULT_INSTRUCTION = (
         "Extract the full content of {url} and return it as clean markdown. "
