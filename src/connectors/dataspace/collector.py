@@ -147,7 +147,7 @@ class DataspaceCollector:
                      "mastodon.", "bsky.")
 
     #: Search-grounded model for :meth:`research` and :meth:`repair`. The
-    #: environment overrides it the way :mod:`api.identity_research` does, and
+    #: environment overrides it the way :mod:`persona_agents.identity` does, and
     #: falls back on the same default so both web-grounded calls of the app
     #: stay on one model.
     SEARCH_MODEL_ENV = ("GEMINI_DATASPACE_MODEL", "GEMINI_RESEARCH_MODEL")
@@ -664,7 +664,7 @@ class DataspaceCollector:
         search results and copies the address out of them.
 
         Uses Gemini's ``google_search`` tool with ``GEMINI_API_KEY``, exactly as
-        :class:`api.identity_research.IdentityResearcher` does; the shared LLM
+        :class:`persona_agents.identity.IdentityResearcher` does; the shared LLM
         layer is text-only and cannot search. Returns None when the key is
         missing or the search fails: the other sources still carry the request.
         """
